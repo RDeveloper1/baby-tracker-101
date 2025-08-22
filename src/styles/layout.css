@@ -1,0 +1,162 @@
+/* src/styles/layout.css */
+/* Base styles */
+:root {
+    /* Safe area variables */
+    --ion-safe-area-top: env(safe-area-inset-top);
+    --ion-safe-area-bottom: env(safe-area-inset-bottom);
+    --ion-safe-area-left: env(safe-area-inset-left);
+    --ion-safe-area-right: env(safe-area-inset-right);
+    
+    /* Custom variables */
+    --tab-bar-height: 56px;
+    --tab-bar-padding: 0px;
+    --content-padding: 16px;
+  }
+  
+  /* Platform specific adjustments */
+  .ios {
+    --tab-bar-padding: var(--ion-safe-area-bottom);
+  }
+  
+  .md {
+    --tab-bar-height: 58px;
+  }
+  
+  /* App Layout */
+  ion-app {
+    background-color: var(--ion-background-color);
+  }
+  
+  /* Tab Bar Styling */
+  ion-tab-bar {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    min-height: var(--tab-bar-height);
+    padding-bottom: var(--tab-bar-padding);
+    border: none;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+  
+  /* Android Material Design specific styles */
+  .md ion-tab-bar {
+    --background: var(--ion-background-color);
+  }
+  
+  .md ion-tab-button {
+    --padding-top: 8px;
+    --padding-bottom: 8px;
+  }
+  
+  .md ion-tab-button ion-icon {
+    font-size: 24px;
+  }
+  
+  /* iOS specific styles */
+  .ios ion-tab-bar {
+    --background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+  }
+  
+  .ios ion-tab-button {
+    --padding-top: 6px;
+    --padding-bottom: calc(6px + var(--ion-safe-area-bottom));
+  }
+  
+  .ios ion-tab-button ion-icon {
+    font-size: 22px;
+  }
+  
+  /* Common Tab Button Styles */
+  ion-tab-button {
+    --color: var(--ion-color-medium);
+    --color-selected: var(--ion-color-primary);
+    position: relative;
+  }
+  
+  /* Active tab indicator */
+  .md ion-tab-button.tab-selected::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 32px;
+    height: 3px;
+    background: var(--ion-color-primary);
+    border-radius: 0 0 3px 3px;
+  }
+  
+  .ios ion-tab-button.tab-selected ion-icon,
+  .ios ion-tab-button.tab-selected ion-label {
+    color: var(--ion-color-primary);
+  }
+  
+  /* Content Adjustments */
+  ion-content {
+    --padding-bottom: calc(var(--tab-bar-height) + var(--tab-bar-padding) + 16px);
+  }
+  
+  /* Card and List Adjustments */
+  ion-card {
+    margin: 16px;
+    border-radius: 16px;
+  }
+  
+  .ios ion-card {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  }
+  
+  .md ion-card {
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Header Adjustments */
+  ion-header ion-toolbar {
+    --padding-top: var(--ion-safe-area-top);
+    --min-height: 56px;
+  }
+  
+  .ios ion-header ion-toolbar {
+    --background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+  }
+  
+  .md ion-header ion-toolbar {
+    --background: var(--ion-color-primary);
+    --color: var(--ion-color-primary-contrast);
+  }
+  
+  /* Animation for tab selection */
+  ion-tab-button {
+    transition: transform 0.2s ease;
+  }
+  
+  ion-tab-button.tab-selected ion-icon {
+    transform: scale(1.1);
+    transition: transform 0.2s ease;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 576px) {
+    ion-card {
+      margin: 12px;
+    }
+    
+    .content-padding {
+      padding: 12px;
+    }
+  }
+  
+  /* Handle notched devices */
+  @supports (padding-bottom: env(safe-area-inset-bottom)) {
+    ion-tab-bar {
+      padding-bottom: var(--ion-safe-area-bottom);
+    }
+    
+    ion-content {
+      --padding-bottom: calc(var(--tab-bar-height) + var(--ion-safe-area-bottom) + 16px);
+    }
+  }
+  

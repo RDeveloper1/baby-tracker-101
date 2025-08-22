@@ -9,6 +9,7 @@ import {
   IonTabBar,
   IonTabButton,
   IonTabs,
+  isPlatform,
   setupIonicReact,
 } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
@@ -45,7 +46,11 @@ import '@ionic/react/css/text-transformation.css';
 import '@ionic/react/css/flex-utils.css';
 import '@ionic/react/css/display.css';
 
-setupIonicReact();
+
+// Initialize Ionic with platform detection
+setupIonicReact({
+  mode: isPlatform('ios') ? 'ios' : 'md'
+});
 
 const App: React.FC = () => (
   <ProfileProvider>
@@ -91,7 +96,7 @@ const App: React.FC = () => (
             </Route>
           </IonRouterOutlet>
 
-          <IonTabBar slot="bottom">
+          <IonTabBar slot="bottom" className={isPlatform('ios') ? 'ios' : 'md'}>
             <IonTabButton tab="home" href="/home">
               <IonIcon icon={homeOutline} />
               <IonLabel>Home</IonLabel>

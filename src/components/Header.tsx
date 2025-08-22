@@ -9,6 +9,7 @@ import {
   IonIcon,
   IonSearchbar,
   IonItem,
+  isPlatform,
 } from '@ionic/react';
 import { notifications, search } from 'ionicons/icons';
 import ProfileSwitcher from './ProfileSwitcher';
@@ -30,7 +31,7 @@ const Header: React.FC<HeaderProps> = ({
   const [showSearchbar, setShowSearchbar] = React.useState(false);
 
   return (
-    <IonHeader className="modern-header">
+    <IonHeader className={isPlatform('ios') ? 'ios modern-header' : 'md modern-header'}>
       <IonToolbar>
         <div className="header-content">
           {!showSearchbar && (
