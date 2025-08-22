@@ -1,0 +1,77 @@
+/* src/pages/Chat.css */
+.chat-list {
+  padding-bottom: 70px;
+}
+
+.message-wrapper {
+  padding: 8px 16px;
+  max-width: 80%;
+}
+
+.user-message {
+  margin-left: auto;
+}
+
+.bot-message {
+  margin-right: auto;
+}
+
+.message-card {
+  margin: 0;
+  --background: var(--ion-color-light);
+}
+
+.user-message .message-card {
+  --background: var(--ion-color-primary);
+  color: white;
+}
+
+.timestamp {
+  font-size: 0.8em;
+  opacity: 0.7;
+  display: block;
+  margin-top: 4px;
+}
+
+.input-area {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: var(--ion-background-color);
+  border-top: 1px solid var(--ion-color-light);
+}
+
+.input-area ion-item {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 8px;
+}
+
+.quick-questions {
+  padding: 16px;
+  background: var(--ion-color-light);
+}
+
+.questions-scroll {
+  display: flex;
+  overflow-x: auto;
+  padding: 8px 0;
+  gap: 8px;
+}
+
+ion-chip {
+  margin: 0;
+}
+
+.message-card ion-card-content {
+  padding: 12px;
+}
+
+.message-card p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+.message-card p + p {
+  margin-top: 8px;
+}

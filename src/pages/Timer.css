@@ -1,0 +1,18 @@
+/* src/pages/Timer.css */
+.timer-content {
+  text-align: center;
+  padding: 20px;
+}
+
+.timer-display {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: var(--ion-color-primary);
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}

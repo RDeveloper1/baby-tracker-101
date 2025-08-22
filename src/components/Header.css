@@ -1,0 +1,107 @@
+/* src/components/Header.css */
+.modern-header {
+  background: transparent;
+}
+
+.modern-header ion-toolbar {
+  --background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --color: #ffffff;
+  --border-color: transparent;
+  --border-width: 0;
+  padding: 8px 0;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+}
+
+.title-container {
+  flex: 1;
+}
+
+.modern-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #ffffff;
+  padding: 0;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.action-button {
+  --padding-start: 8px;
+  --padding-end: 8px;
+  --color: #ffffff;
+  position: relative;
+}
+
+.action-button ion-icon {
+  font-size: 1.4rem;
+}
+
+.notification-badge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: #ff4961;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-size: 0.7rem;
+  min-width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translate(50%, -50%);
+}
+
+.modern-searchbar {
+  --background: rgba(255, 255, 255, 0.1);
+  --color: #ffffff;
+  --placeholder-color: rgba(255, 255, 255, 0.8);
+  --icon-color: #ffffff;
+  --clear-button-color: #ffffff;
+  --cancel-button-color: #ffffff;
+  padding: 0;
+  margin: 0;
+}
+
+/* Update ProfileSwitcher styles to match the new header */
+.profile-button {
+  --background: rgba(255, 255, 255, 0.1);
+  --background-hover: rgba(255, 255, 255, 0.2);
+  --color: #ffffff;
+  border-radius: 20px;
+  margin: 0;
+}
+
+.profile-button ion-label {
+  margin-left: 8px;
+  margin-right: 4px;
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .modern-title {
+    font-size: 1.1rem;
+  }
+
+  .action-button ion-icon {
+    font-size: 1.2rem;
+  }
+
+  .notification-badge {
+    font-size: 0.6rem;
+    min-width: 16px;
+    height: 16px;
+  }
+}

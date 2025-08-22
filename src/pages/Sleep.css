@@ -1,0 +1,35 @@
+/* src/pages/Sleep.css */
+.sleep-card {
+  margin: 16px 0;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.sleep-form {
+  margin: 16px 0;
+}
+
+.location-chips {
+  padding: 16px;
+}
+
+.chips-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+ion-chip {
+  --background: #f4f5f8;
+  --color: #666666;
+}
+
+ion-chip.selected {
+  --background: var(--ion-color-primary);
+  --color: #ffffff;
+}
+
+ion-segment {
+  margin-bottom: 16px;
+}

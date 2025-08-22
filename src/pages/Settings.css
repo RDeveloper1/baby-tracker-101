@@ -1,0 +1,24 @@
+/* src/pages/Settings.css */
+ion-item {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 16px;
+}
+
+ion-item ion-icon[slot='start'] {
+  margin-right: 16px;
+  color: var(--ion-color-primary);
+}
+
+ion-modal ion-content {
+  --padding-top: 16px;
+  --padding-bottom: 16px;
+}
+
+.profile-section {
+  margin-bottom: 16px;
+}
+
+ion-button.ion-margin {
+  margin: 16px;
+}

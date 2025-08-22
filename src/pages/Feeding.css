@@ -1,0 +1,25 @@
+/* src/pages/Feeding.css */
+.feeding-card {
+  max-width: 500px;
+  margin: 20px auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.feeding-card ion-segment {
+  margin-bottom: 20px;
+}
+
+.feeding-card ion-item {
+  --padding-start: 0;
+}
+
+.save-button {
+  margin-top: 20px;
+}
+
+ion-segment-button {
+  --color: #3880ff;
+  --color-checked: #ffffff;
+  --background-checked: #3880ff;
+}

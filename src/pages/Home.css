@@ -1,0 +1,293 @@
+/* src/pages/Home.css */
+/* Card Base Styles */
+.summary-card {
+  margin: 0;
+  height: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.summary-card:active {
+  transform: scale(0.98);
+}
+
+/* Card Content Styles */
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 8px;
+}
+
+.card-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+  padding: 12px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Card Typography */
+.card-content h2 {
+  margin: 8px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+}
+
+.time-text {
+  font-size: 14px;
+  margin: 4px 0;
+  color: white;
+  font-weight: 500;
+}
+
+.feature-text {
+  font-size: 14px;
+  margin: 4px 0;
+  color: white;
+  font-weight: 500;
+}
+
+.small-text {
+  font-size: 12px;
+  opacity: 0.8;
+  color: white !important;
+}
+
+/* Vibrant Gradients */
+.feeding {
+  background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.2);
+}
+
+.sleep {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  box-shadow: 0 4px 15px rgba(79, 172, 254, 0.2);
+}
+
+.diaper {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+  box-shadow: 0 4px 15px rgba(67, 233, 123, 0.2);
+}
+
+.chat {
+  background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+  box-shadow: 0 4px 15px rgba(161, 140, 209, 0.2);
+}
+
+/* Quick Actions Styles */
+.quick-actions-card {
+  margin: 16px 0;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.quick-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 8px;
+}
+
+.quick-action-button {
+  --background: var(--ion-color-light);
+  --background-hover: var(--ion-color-light-shade);
+  --background-activated: var(--ion-color-light-shade);
+  height: 70px;
+  margin: 0;
+  border-radius: 12px;
+}
+
+.quick-action-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 8px;
+}
+
+.quick-action-content ion-icon {
+  font-size: 24px;
+  color: var(--ion-color-primary);
+}
+
+.quick-action-content span {
+  font-size: 14px;
+  color: var(--ion-color-dark);
+}
+
+/* Hover Effects */
+.summary-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Schedule Card Styles */
+.schedule-card {
+  margin: 16px 0;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.schedule-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.schedule-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ion-color-dark);
+}
+
+.schedule-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.schedule-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  background: var(--ion-color-light);
+  border-radius: 12px;
+  transition: transform 0.2s ease;
+}
+
+.schedule-item:active {
+  transform: scale(0.98);
+}
+
+.schedule-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+
+.schedule-icon ion-icon {
+  font-size: 20px;
+  color: white;
+}
+
+/* Icon backgrounds */
+.feeding-icon {
+  background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+}
+
+.sleep-icon {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.appointment-icon {
+  background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.schedule-details {
+  flex: 1;
+}
+
+.schedule-details h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ion-color-dark);
+}
+
+.schedule-details p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: var(--ion-color-medium);
+}
+
+.reminder-button {
+  margin: 0;
+  --padding-start: 8px;
+  --padding-end: 8px;
+}
+
+.reminder-button ion-icon {
+  font-size: 20px;
+  color: var(--ion-color-medium);
+}
+
+.add-reminder-button {
+  margin-top: 16px;
+  height: 44px;
+  --background: var(--ion-color-light);
+  --color: var(--ion-color-primary);
+  --border-radius: 12px;
+  font-weight: 500;
+}
+
+/* Hover effects */
+.schedule-item:hover {
+  background: var(--ion-color-light-shade);
+}
+
+.reminder-button:hover ion-icon {
+  color: var(--ion-color-primary);
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .schedule-header h2 {
+    font-size: 16px;
+  }
+
+  .schedule-details h3 {
+    font-size: 14px;
+  }
+
+  .schedule-details p {
+    font-size: 12px;
+  }
+
+  .schedule-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .schedule-icon ion-icon {
+    font-size: 18px;
+  }
+}
+
+/* Add margin to create space between sections */
+.summary-grid {
+  margin-bottom: 16px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 576px) {
+  .card-icon {
+    font-size: 24px;
+    padding: 10px;
+  }
+
+  .card-content h2 {
+    font-size: 14px;
+  }
+
+  .time-text,
+  .feature-text {
+    font-size: 12px;
+  }
+
+  .small-text {
+    font-size: 11px;
+  }
+}
