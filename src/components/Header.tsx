@@ -36,6 +36,7 @@ const Header: React.FC<HeaderProps> = ({
         <div className="header-content">
           {!showSearchbar && (
             <>
+            
               <div className="title-container">
                 <IonTitle className="modern-title">{title}</IonTitle>
               </div>
